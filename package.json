@@ -1,0 +1,22 @@
+{
+  "name": "bluemail-backend",
+  "version": "1.0.0",
+  "scripts": {
+    "start:all": "concurrently \"npm run start:auth\" \"npm run start:email\" \"npm run start:inbox\" \"npm run start:attachment\" \"npm run start:notification\" \"npm run start:admin\"",
+    "start:auth": "cd services/auth-service && nodemon app.js",
+    "start:email": "cd services/email-service && nodemon app.js",
+    "start:inbox": "cd services/inbox-service && nodemon app.js",
+    "start:attachment": "cd services/attachment-service && nodemon app.js",
+    "start:notification": "cd services/notification-service && nodemon app.js",
+    "start:admin": "cd admin/admin-panel && nodemon app.js"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "nodemon": "^3.1.10"
+  },
+  "main": "index.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
