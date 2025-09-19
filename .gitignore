@@ -10,6 +10,9 @@ package-lock.json
 .env.local
 .env.*.local
 
+db.js
+**db.js
+
 # Logs
 logs
 *.log
